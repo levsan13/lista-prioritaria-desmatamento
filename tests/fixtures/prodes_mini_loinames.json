@@ -1,0 +1,6 @@
+{"data": {"id": 3, "name": "PRODES LEGAL AMAZON", "description": "year temporal resolution"},
+ "lois": [
+  {"gid": 1, "name": "uf", "loinames": [{"gid": 18281, "loiname": "Pará"}]},
+  {"gid": 2, "name": "mun", "loinames": [{"codibge": 1500602, "gid": 19001, "loiname": "Altamira"},
+                                         {"codibge": 1100015, "gid": 19002, "loiname": "Alta Floresta D'Oeste"}]}
+ ]}

@@ -1,0 +1,205 @@
+{
+  "periodo": [
+    2008,
+    2026
+  ],
+  "municipios_painel": 673,
+  "municipios_amostra_comparavel": 483,
+  "municipios_ja_listados": 92,
+  "participacao_lista2008": {
+    "2008": 0.3644719369721744,
+    "2026": 0.31718846891539154
+  },
+  "desmatamento_total_km2": {
+    "2008": 13269.06,
+    "2021": 12406.43,
+    "2026": 3467.1500000000005
+  },
+  "especificacoes": [
+    {
+      "especificacao": "1. Sem ajuste",
+      "municipios": 447,
+      "tratados": 56,
+      "efeito_pos": 0.22875477423512142,
+      "ic95_inf": -0.009321230166299826,
+      "ic95_sup": 0.4713248928140322,
+      "media_pre": -0.3635943936582196,
+      "pre_ic95_inf": -0.6144384153444075,
+      "pre_ic95_sup": -0.09329900404474155,
+      "janela_pre": "-6 a -2",
+      "efeito_pos_pct": 25.703374414907543,
+      "ic95_pct": [
+        -0.9277922166130517,
+        60.211541891449926
+      ],
+      "escala": "log"
+    },
+    {
+      "especificacao": "2. Mesma UF",
+      "municipios": 447,
+      "tratados": 56,
+      "efeito_pos": 0.16556002518785937,
+      "ic95_inf": -0.06572578844958374,
+      "ic95_sup": 0.3967667057818679,
+      "media_pre": -0.3029773698897017,
+      "pre_ic95_inf": -0.5575960608491524,
+      "pre_ic95_sup": -0.03488570199526837,
+      "janela_pre": "-6 a -2",
+      "efeito_pos_pct": 18.00537935442635,
+      "ic95_pct": [
+        -6.36124026147101,
+        48.700897898493366
+      ],
+      "escala": "log"
+    },
+    {
+      "especificacao": "3. Mesma UF e fronteira parecida",
+      "municipios": 447,
+      "tratados": 56,
+      "efeito_pos": 0.06094147166182522,
+      "ic95_inf": -0.17529888751274064,
+      "ic95_sup": 0.2812885518959599,
+      "media_pre": -0.24587912535679432,
+      "pre_ic95_inf": -0.514637396348386,
+      "pre_ic95_sup": 0.019886640814849966,
+      "janela_pre": "-6 a -2",
+      "efeito_pos_pct": 6.2836706300579985,
+      "ic95_pct": [
+        -16.079384495959857,
+        32.48358326775458
+      ],
+      "escala": "log"
+    },
+    {
+      "especificacao": "4. Trajetória parecida antes da entrada",
+      "municipios": 447,
+      "tratados": 49,
+      "efeito_pos": 0.28684249400688594,
+      "ic95_inf": 0.05700677320161539,
+      "ic95_sup": 0.4895659721523058,
+      "media_pre": -0.09490128492072687,
+      "pre_ic95_inf": -0.26852543783868,
+      "pre_ic95_sup": 0.07458621603931362,
+      "janela_pre": "-6 a -4",
+      "efeito_pos_pct": 33.221436520329725,
+      "ic95_pct": [
+        5.866298090902884,
+        63.16079029854398
+      ],
+      "escala": "log"
+    },
+    {
+      "especificacao": "5. Completa (UF, fronteira e trajetória)",
+      "municipios": 447,
+      "tratados": 49,
+      "efeito_pos": 0.12257080093795973,
+      "ic95_inf": -0.09808208488134287,
+      "ic95_sup": 0.3106336979996843,
+      "media_pre": -0.13165841860274655,
+      "pre_ic95_inf": -0.30637165150401274,
+      "pre_ic95_sup": 0.03749911585634978,
+      "janela_pre": "-6 a -4",
+      "efeito_pos_pct": 13.039915056098945,
+      "ic95_pct": [
+        -9.342551535937954,
+        36.42893877150206
+      ],
+      "escala": "log"
+    },
+    {
+      "especificacao": "6. Completa, só nunca listados como controle",
+      "municipios": 447,
+      "tratados": 49,
+      "efeito_pos": 0.18413862771801742,
+      "ic95_inf": -0.05130011736320088,
+      "ic95_sup": 0.3898482695198385,
+      "media_pre": -0.1262211429471557,
+      "pre_ic95_inf": -0.32006253965740394,
+      "pre_ic95_sup": 0.05006643370820245,
+      "janela_pre": "-6 a -4",
+      "efeito_pos_pct": 20.21824673573681,
+      "ic95_pct": [
+        -5.000648180475521,
+        47.67567078783658
+      ],
+      "escala": "log"
+    },
+    {
+      "especificacao": "7. Completa, todos os municípios",
+      "municipios": 637,
+      "tratados": 49,
+      "efeito_pos": 0.39942940330897186,
+      "ic95_inf": 0.188793140991636,
+      "ic95_sup": 0.6233608285473533,
+      "media_pre": -0.18451661523274657,
+      "pre_ic95_inf": -0.3726367267769097,
+      "pre_ic95_sup": 0.005850769788665612,
+      "janela_pre": "-6 a -4",
+      "efeito_pos_pct": 49.097371021359606,
+      "ic95_pct": [
+        20.77910841740544,
+        86.51860905006639
+      ],
+      "escala": "log"
+    },
+    {
+      "especificacao": "8. Completa, em km² por ano",
+      "municipios": 447,
+      "tratados": 49,
+      "efeito_pos": -3.0927171308064914,
+      "ic95_inf": -18.89711216467503,
+      "ic95_sup": 13.52686687261941,
+      "media_pre": -8.328483887814057,
+      "pre_ic95_inf": -14.43010547675078,
+      "pre_ic95_sup": -1.7025725799886207,
+      "janela_pre": "-6 a -4",
+      "escala": "km2"
+    }
+  ],
+  "principal": {
+    "att_pos": 0.12257080093795973,
+    "att_pos_ic": [
+      -0.09808208488134287,
+      0.3106336979996843
+    ],
+    "media_pre": -0.13165841860274655,
+    "media_pre_ic": [
+      -0.30637165150401274,
+      0.03749911585634978
+    ],
+    "janela_pos": [
+      0,
+      4
+    ],
+    "janela_pre": [
+      -6,
+      -4
+    ],
+    "n_boot": 999,
+    "controle": "ainda_nao_tratados",
+    "defasagens": [
+      1,
+      2,
+      3
+    ],
+    "covariaveis": [
+      "uf",
+      "frac_desmat_2007",
+      "log_area"
+    ],
+    "n_municipios": 447,
+    "coortes_usadas": {
+      "2012": 7,
+      "2013": 2,
+      "2018": 8,
+      "2019": 2,
+      "2022": 9,
+      "2023": 4,
+      "2024": 10,
+      "2025": 7
+    },
+    "n_tratados": 49
+  },
+  "n_boot": 999,
+  "segundos": 101.2
+}

@@ -1,0 +1,14 @@
+{"name": "PRODES LEGAL AMAZON (recorte de teste)", "clazz": "deforestation",
+ "periods": [
+  {"startDate": {"year": 1500, "month": 8, "day": 10}, "endDate": {"year": 2007, "month": 7, "day": 31},
+   "features": [{"loi": 2, "loiname": 19001, "areas": [{"area": 5916.07, "type": 1}]},
+                {"loi": 2, "loiname": 19002, "areas": [{"area": 2213.61, "type": 1}]},
+                {"loi": 1, "loiname": 18281, "areas": [{"area": 99999.0, "type": 1}]}]},
+  {"startDate": {"year": 2007, "month": 8, "day": 1}, "endDate": {"year": 2008, "month": 7, "day": 31},
+   "features": [{"loi": 2, "loiname": 19001, "areas": [{"area": 338.07, "type": 1}]},
+                {"loi": 2, "loiname": 19002, "areas": [{"area": 26.16, "type": 1}]}]},
+  {"startDate": {"year": 2008, "month": 8, "day": 1}, "endDate": {"year": 2009, "month": 7, "day": 31},
+   "features": [{"loi": 2, "loiname": 19001, "areas": [{"area": 38.88, "type": 1}]},
+                {"loi": 2, "loiname": 19001, "areas": [{"area": 0.007, "type": 1}]},
+                {"loi": 1, "loiname": 18281, "areas": [{"area": 4000.0, "type": 1}]}]}
+ ]}

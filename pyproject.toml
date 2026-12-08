@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "listaprio"
+version = "0.1.0"
+description = "Avaliação de impacto da lista de municípios prioritários contra o desmatamento na Amazônia (PRODES/INPE, MMA, IBGE)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Sergio Levy Nobre dos Santos", email = "levy@fisica.ufc.br"}]
+dependencies = ["numpy>=1.26", "pandas>=2.1", "matplotlib>=3.8", "geopandas>=0.14", "pyogrio>=0.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "nbformat>=5", "nbclient>=0.10", "ipykernel>=6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
